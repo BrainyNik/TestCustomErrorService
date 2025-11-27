@@ -1,0 +1,3 @@
+### Call approveClaim Action
+POST http://localhost:4004/odata/v4/error/test
+Content-Type: application/json
